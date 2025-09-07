@@ -1,25 +1,3 @@
-# README
-
-This README would normally document whatever steps are necessary to get the
-application up and running.
-
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
 # AiChat
+Project Description:
+A Ruby on Rails application with a Gemini-powered AI chat interface. The frontend is built using HTML, CSS, and Bootstrap, styled like Google’s Gemini/ChatGPT. Users can type messages, which are sent to the backend using Fetch API. The backend (AiChatController) connects to Google’s Gemini 1.5 Flash API and returns AI-generated responses in real time. This project demonstrates Rails integration with modern LLM APIs, providing a simple, clean, and responsive chat UI.
